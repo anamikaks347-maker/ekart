@@ -4,7 +4,7 @@ function ProductCard({ product, setCart }) {
 
     const addToCart = async () => {
         try {
-            const response = await fetch("http://localhost:3000/cart");
+            const response = await fetch("https://ekart-backend-5.onrender.com/cart");
             const cart = await response.json();
 
             const existingProduct = cart.find(
@@ -14,7 +14,7 @@ function ProductCard({ product, setCart }) {
             if (existingProduct) {
 
                 await fetch(
-                    `http://localhost:3000/cart/${existingProduct.id}`,
+                    `https://ekart-backend-5.onrender.com/cart/${existingProduct.id}`,
                     {
                         method: "PATCH",
                         headers: {
@@ -28,7 +28,7 @@ function ProductCard({ product, setCart }) {
 
             } else {
 
-                await fetch("http://localhost:3000/cart", {
+                await fetch("https://ekart-backend-5.onrender.com/cart", {
                     method: "POST",
                     headers: {
                         "Content-Type": "application/json"
@@ -44,7 +44,7 @@ function ProductCard({ product, setCart }) {
             }
 
             const updatedResponse = await fetch(
-                "http://localhost:3000/cart"
+                "https://ekart-backend-5.onrender.com/cart"
             );
 
             const updatedCart = await updatedResponse.json();
