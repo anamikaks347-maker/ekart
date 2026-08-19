@@ -5,7 +5,7 @@ function Home({ setCart }) {
     const [products, setproducts] = useState([]);
 
     useEffect(() => {
-        fetch("http://localhost:3000/products")
+        fetch(" https://ekart-backend-5.onrender.com/products")
             .then(response => response.json())
             .then(data => {
                 setproducts(data);
