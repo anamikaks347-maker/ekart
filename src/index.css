@@ -1,0 +1,9 @@
+*{
+  padding: opx;
+  margin: 0px;
+  box-sizing: border-box;
+  font-family: "Didact Gothic",sans-serif;
+}
+.cart-logo{
+  mix-blend-mode:multiply;
+}
