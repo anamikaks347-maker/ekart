@@ -54,7 +54,7 @@ function Cart({ cart, setCart }) {
         try {
 
             const response = await fetch(
-                `http://localhost:3000/cart/${item.id}`,
+                `https://ekart-backend-5.onrender.com/cart/${item.id}`,
                 {
                     method: "PATCH",
                     headers: {
@@ -88,7 +88,7 @@ function Cart({ cart, setCart }) {
         try {
 
             await fetch(
-                `http://localhost:3000/cart/${item.id}`,
+                `https://ekart-backend-5.onrender.com/cart/${item.id}`,
                 {
                     method: "DELETE"
                 }
